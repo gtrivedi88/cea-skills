@@ -1,0 +1,18 @@
+# Source reference documents (not part of the skill)
+*.pdf
+Getting started with accessibility for writers.md
+
+# Working files from audit gap extraction
+gap-extracts/
+
+# Planning and design docs (internal working files)
+docs/
+
+# Claude Code project context
+claude.md
+
+# OS and editor files
+.DS_Store
+*.swp
+*.swo
+*~

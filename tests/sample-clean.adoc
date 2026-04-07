@@ -1,0 +1,49 @@
+[id="configuring-application-logging_{context}"]
+= Configuring application logging
+
+You can configure application logging to capture diagnostic information about your Red{nbsp}Hat OpenShift Container Platform cluster.
+
+.Prerequisites
+
+* You have access to the cluster as a user with the `cluster-admin` role.
+* You have installed the OpenShift CLI (`oc`).
+
+.Procedure
+
+. Log in to the OpenShift Container Platform web console.
+
+. Navigate to **Administration** > **Cluster Settings**.
+
+. On the **Configuration** tab, select **ClusterLogging**.
+
+. Set the log level to `debug` by editing the configuration:
++
+[source,yaml]
+----
+apiVersion: logging.openshift.io/v1
+kind: ClusterLogging
+metadata:
+  name: instance
+spec:
+  logLevel: debug
+----
+
+.Verification
+
+* Verify that the logging pods are running:
++
+[source,terminal]
+----
+$ oc get pods -n openshift-logging
+----
++
+.Example output
+[source,terminal]
+----
+NAME                           READY   STATUS    RESTARTS   AGE
+cluster-logging-operator-...   1/1     Running   0          5m
+----
+
+.Additional resources
+
+* For information about log levels, see xref:logging-config-reference_{context}[Logging configuration reference].

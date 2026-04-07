@@ -1,0 +1,25 @@
+= Understanding the Application Architecture
+
+Red Hat OpenShift Container Platform wants to provide a scalable container
+orchestration solution. The application's architecture is designed to be
+modular, i.e. each component can be deployed independently.
+
+== How to install the components
+
+To install the components, run the following command:
+
+----
+$ oc apply -f config.yaml
+----
+
+NOTE: The frontend and backend services must be running before you proceed.
+
+TIP: You can also use the CLI tool to manage the application.
+
+The system is smart enough to detect changes and will automatically restart
+the affected services. E.g., if you update the config file, the system knows
+to restart.
+
+== Additional resources
+
+* See the link:https://bit.ly/ocp-docs[OpenShift documentation] for more info.

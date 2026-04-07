@@ -1,0 +1,33 @@
+// No anchor ID
+= Configure the Application
+
+The application is configured by the administrator to ensure it can connect to the backend
+server. We will walk you through the steps to set up the application. Please follow the steps
+below carefully.
+
+Click on the *Settings* button on the left side of the screen.
+
+.Prerequisite
+* You should have admin access
+
+.Procedure
+. First, you should navigate to the settings page
+. Next, the configuration file needs to be edited. The configuration file is located at
+`/etc/myapp/config.yaml`. You will need to utilize your favorite text editor to make the
+following changes:
++
+[source]
+----
+$ sudo vi /etc/myapp/config.yaml
+$ sudo systemctl restart myapp
+----
++
+Where `vi` is the text editor and `myapp` is the application service.
+. Then, whitelist the IP addresses that are allowed to connect:
++
+image::whitelist-config.png[]
++
+. Terminate the old process and execute the new configuration
+
+.Additional Resource
+* For more information, click link:https://example.com[here].
