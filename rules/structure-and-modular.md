@@ -911,4 +911,46 @@ The introduction to every module (concept, procedure, or reference) is a single,
 - **Correct:** Combining that parameter description with related parameters in a comprehensive reference topic
 - **Belongs in:** `structure-and-modular.md`
 
+### IBM-Structure-16
+- **Source:** IBM Style p168 (book elements)
+- **Topic:** Standard sequence of book elements
+- **Rule:** Follow the standard sequence: front cover, title page, back of title page, table of contents, list of figures, list of tables, preface, summary of changes, body content, appendixes, notices, glossary, bibliography, index, back cover.
+- **Incorrect:** Placing the glossary before the appendixes, or the summary of changes before the table of contents
+- **Correct:** Following the standard element order with TOC before preface, preface before body, and appendixes before notices
+
+### IBM-Structure-17
+- **Source:** IBM Style p170 (table of contents)
+- **Topic:** Table of contents formatting
+- **Rule:** Use the title "Contents" for the table of contents. Select heading levels so that there is not more than one contents page per 50 pages of text. Use leader dots between the heading text and the page number.
+- **Incorrect:** Titling the TOC "Table of Contents" with four levels of headings for a 30-page document, producing two TOC pages
+- **Correct:** Titling the TOC "Contents" with two heading levels, keeping the TOC to one page for a 50-page document
+
+### IBM-Structure-18
+- **Source:** IBM Style p171 (preface)
+- **Topic:** Preface content requirements
+- **Rule:** Title the preface "About this publication" or "About this information." Include required subtopics: Intended audience, Conventions and terminology, and Prerequisite and related information.
+- **Incorrect:** A preface titled "Introduction" with no audience, conventions, or prerequisite information
+- **Correct:** A preface titled "About this publication" containing sections for intended audience, conventions, and prerequisites
+
+### IBM-Structure-19
+- **Source:** IBM Style p172 (summary of changes)
+- **Topic:** Summary of changes format
+- **Rule:** Place summaries of changes in reverse chronological order, starting with the most recent. Do not include revision bars. Place the summary after the preface.
+- **Incorrect:** Listing changes in chronological order with revision bars, placed before the preface
+- **Correct:** Listing changes in reverse chronological order without revision bars, placed after the preface
+
+### IBM-Structure-20
+- **Source:** IBM Style p172-173 (chapter numbering)
+- **Topic:** Consecutive chapter numbering
+- **Rule:** Number chapters consecutively throughout the book. Do not restart numbering at Chapter 1 in each part.
+- **Incorrect:** Part I: Chapter 1, Chapter 2; Part II: Chapter 1, Chapter 2
+- **Correct:** Part I: Chapter 1, Chapter 2; Part II: Chapter 3, Chapter 4
+
+### IBM-Structure-21
+- **Source:** IBM Style p173-174 (appendixes)
+- **Topic:** Appendix naming convention
+- **Rule:** A single appendix uses "Appendix." followed by a descriptive title. Multiple appendixes use "Appendix" followed by a capital letter, a period, and a descriptive title.
+- **Incorrect:** Appendix 1. Performance considerations; Appendix: Performance
+- **Correct:** Appendix. Performance considerations (single); Appendix A. Performance considerations (multiple)
+
 ---

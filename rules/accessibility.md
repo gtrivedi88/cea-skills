@@ -217,4 +217,32 @@ Rules for accessible documentation from the Red Hat accessibility guide, RH supp
 - **Correct:** A table with clear column headers, descriptive text in the first column, no spanned or empty cells, and no footnotes
 - **Belongs in:** `accessibility.md`
 
+### IBM-Access-013
+- **Source:** IBM Style p217 (type size)
+- **Topic:** Minimum 8-point type size for all documentation
+- **Rule:** All documentation text must use a type size that corresponds to a minimum of 8 points, per ISO/IEC 26514:2008. This applies to all content, not just tables and legal notices. Some legal jurisdictions do not accept notices with text smaller than 8 points.
+- **Incorrect:** Using 6-point type for footnotes or sidebar content
+- **Correct:** Using at least 8-point type for all text including footnotes, sidebars, and captions
+
+### IBM-Access-014
+- **Source:** IBM Style p69 (icons and translation)
+- **Topic:** Avoid English-word-based icons for global audiences
+- **Rule:** Icons based on English words are problematic for translation because the word may not start with the same letter in other languages. For example, using the character "B" to indicate bold text is difficult to translate because "bold" may not start with "B" in other languages.
+- **Incorrect:** Using letter-based icons (B, I, U) without alternative representations for translated content
+- **Correct:** Using universally recognizable symbols or providing localized icon alternatives
+
+### IBM-Access-015
+- **Source:** IBM Style p69 (national flags)
+- **Topic:** Do not use national flags in documentation
+- **Rule:** Do not use national flags in documentation. The Paris Convention prohibits use of national flags for certain purposes. Flags may be interpreted as endorsement or sponsorship. Some countries are sensitive about the context in which their flag is displayed.
+- **Incorrect:** Using country flags as icons for language selection or regional content
+- **Correct:** Using language names or ISO country codes instead of flags
+
+### IBM-Access-016
+- **Source:** IBM Style p69 (geographic maps)
+- **Topic:** Keep geographic maps current and consider translation
+- **Rule:** Geographic information (boundaries, country names) changes continually, so maps must be updated regularly. When translating content, consider substituting a foreign-language map. Include source attribution or the standard map disclaimer.
+- **Incorrect:** Using a map from 2005 that shows outdated country boundaries without any disclaimer
+- **Correct:** Using a current map with source attribution, and providing localized map versions for translated content
+
 ---

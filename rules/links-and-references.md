@@ -518,3 +518,27 @@ To state a requirement that includes earlier or later versions of a product, use
 
 - Incorrect: `Requires ProductName 5.1+` or `Requires ProductName 5.1 and above`
 - Correct: `Requires ProductName 5.1 or later`
+
+`IBM-Link-66` | **warning** | Source: IBM Style p142
+Do not include a trailing forward slash at the end of a web address.
+
+- Incorrect: `See https://www.example.com/docs/`
+- Correct: `See https://www.example.com/docs`
+
+`IBM-Link-67` | **suggestion** | Source: IBM Style p142
+If a web address does not fit on one line, end the first line after an existing forward slash or double forward slash, and continue the address on the next line. Do not add a hyphen to indicate the break.
+
+- Incorrect: Breaking a URL mid-word and adding a hyphen: `https://www.example.com/docu-` `mentation/guide`
+- Correct: Breaking after a slash: `https://www.example.com/` `documentation/guide`
+
+`IBM-Link-68` | **suggestion** | Source: IBM Style p174
+In bibliography entries, avoid value judgments such as "useful" or "good" in annotations. Use a consistent citation format for all entries.
+
+- Incorrect: "This useful guide covers installation" in a bibliography annotation
+- Correct: "Covers installation procedures for version 12.0" in a bibliography annotation
+
+`IBM-Link-69` | **suggestion** | Source: IBM Style p232
+After the first reference to a product or service in a document, use a consistent generic name for all subsequent references. Explain generic names in the preface or introduction if needed.
+
+- Incorrect: Referring to the same product as "the platform," "the tool," and "the system" interchangeably
+- Correct: Using "the platform" consistently after introducing the full product name on first reference

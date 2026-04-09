@@ -1251,3 +1251,122 @@ Use a consistent AI label to indicate whenever artificial intelligence is being 
 
 - Incorrect: Presenting AI-generated responses without any label or indicator
 - Correct: Including a consistent label such as "AI-generated" on all responses produced by an AI assistant
+
+`IBM-Grammar-183` | **suggestion** | Source: IBM Style p109 (pronouns)
+
+When referring to a named non-IBM organization, use the personal pronouns "they," "them," and "their." Use "we," "us," and "our" when referring to your own organization. Use "it" for an unnamed company, or "they" for more than one unnamed company.
+
+- Incorrect: Acme Corporation announced that it will release a new product (using "it" for a named organization)
+- Correct: Acme Corporation announced that they will release a new product
+
+`IBM-Grammar-184` | **warning** | Source: IBM Style p109 (pronouns)
+
+Ensure the noun to which a pronoun refers is clear. Avoid sentences in which a pronoun can refer to more than one noun or refers to an unstated noun.
+
+- Incorrect: Maria told Susan that her report was late (ambiguous "her")
+- Correct: Maria told Susan that Susan's report was late
+
+`IBM-Grammar-185` | **warning** | Source: IBM Style p111-112 (relative pronouns)
+
+Use "that" (without a comma) for restrictive clauses. Use "which" (preceded by a comma) for nonrestrictive clauses. Use "who" (not "that" or "which") to refer to a person. Use "whose" for both animate and inanimate objects.
+
+- Incorrect: The server which handles authentication is down; The user that logged in first
+- Correct: The server that handles authentication is down; The user who logged in first
+
+`IBM-Grammar-186` | **warning** | Source: IBM Style p111 (pronouns)
+
+Do not use the pronoun "it" to refer to a person. If possible, rewrite to avoid the pronoun. To refer to a chatbot or AI assistant, use "it."
+
+- Incorrect: When the user logs in, it sees a dashboard
+- Correct: When the user logs in, the user sees a dashboard; The chatbot processes the request and it returns a response
+
+`IBM-Grammar-187` | **warning** | Source: IBM Style p113 (verbs)
+
+Do not use verb forms as nouns or adjectives. Use the corresponding noun form instead.
+
+- Incorrect: After the compile; the debug function; during the install
+- Correct: After the compilation; the debugging function; during the installation
+
+`IBM-Grammar-188` | **suggestion** | Source: IBM Style p114 (verbs)
+
+Do not omit the verb from the second coordinate clause in a sentence with two coordinate clauses.
+
+- Incorrect: The file names are displayed in uppercase characters and the other file attributes in lowercase characters
+- Correct: The file names are displayed in uppercase characters, and the other file attributes are displayed in lowercase characters
+
+`IBM-Grammar-189` | **warning** | Source: IBM Style p114 (dangling modifiers)
+
+When using a verb phrase with a participle at the beginning of a sentence, ensure it modifies the correct subject. Avoid dangling modifiers.
+
+- Incorrect: Having configured your environment, the program is ready to be used
+- Correct: After you configure your environment, you can use the program
+
+`IBM-Grammar-190` | **suggestion** | Source: IBM Style p114 (mood)
+
+Use the imperative mood for instructions and procedures. Use the indicative mood for facts and explanations. Do not use the subjunctive mood in technical documentation.
+
+- Incorrect: It is important that the file be saved before proceeding; If you were to save the file
+- Correct: Save the file before proceeding; If you save the file
+
+`IBM-Grammar-191` | **warning** | Source: IBM Style p116 (subject-verb agreement)
+
+When subjects are joined by "or" or "nor," the verb agrees with the subject that is closer to the verb.
+
+- Incorrect: Neither service nor support are included; Either the editor or the writers runs the tool
+- Correct: Neither service nor support is included; Either the editor or the writers run the tool
+
+`IBM-Grammar-192` | **suggestion** | Source: IBM Style p65 (self-referential text exception)
+
+Self-referential text is acceptable in speaker notes for learning modules and tutorials, even though it should be avoided in standard technical documentation.
+
+- Incorrect: In this topic, we describe how to configure the server (in standard documentation)
+- Correct: In this module, we walk through configuring the server (in learning module speaker notes)
+
+`IBM-Grammar-193` | **warning** | Source: IBM Style p67 (global audiences)
+
+Use "given name" and "surname" instead of "first name" and "last name" for global-audience content, because naming conventions vary by culture.
+
+- Incorrect: Enter your first name and last name
+- Correct: Enter your given name and surname
+
+`IBM-Grammar-194` | **suggestion** | Source: IBM Style p67 (global audiences)
+
+Do not use fictitious or made-up terms in examples. Use terms that can be translated and understood by a global audience.
+
+- Incorrect: Enter a value such as "didget" or "gidget" in the field
+- Correct: Enter a value such as "widget" or "component" in the field
+
+`IBM-Grammar-195` | **warning** | Source: IBM Style p68 (global audiences)
+
+Do not use programming commands, product entity names, or UI labels as generic verbs or nouns in running text. This misuse confuses readers and causes translation problems.
+
+- Incorrect: DROP the object from the database; The module is LOADed into memory
+- Correct: To delete an object, issue the DROP statement; The module is loaded into memory
+
+`IBM-Grammar-196` | **warning** | Source: IBM Style p225-226 (geographic terminology)
+
+Use current, correct geographic terminology. Do not use outdated terms. Do not use "state" for a province, "country" for a region, or other imprecise geographic terms.
+
+- Incorrect: Bombay; Ceylon; The country of Hong Kong
+- Correct: Mumbai; Sri Lanka; Hong Kong SAR of the PRC
+
+`IBM-Grammar-197` | **suggestion** | Source: IBM Style p226 (geographic abbreviations)
+
+Do not abbreviate geographic regions in general text. Spell out state and province names unless the abbreviation is internationally recognized or defined on first use.
+
+- Incorrect: The data center is located in OR
+- Correct: The data center is located in Oregon
+
+`IBM-Grammar-198` | **suggestion** | Source: IBM Style p226 (geographic capitalization)
+
+Capitalize places on maps and derived proper nouns. Use lowercase for compass directions and directional adjectives. Capitalize regional terms accepted as place names but use lowercase for derived adjectives.
+
+- Incorrect: The server is in the west coast data center; a Western climate
+- Correct: The server is in the West Coast data center; a western climate
+
+`IBM-Grammar-199` | **suggestion** | Source: IBM Style p226-227 (geographic context)
+
+Provide sufficient context for geographic references. Consider audience familiarity and potential confusion between locations with the same name in different regions.
+
+- Incorrect: The office is in Cambridge
+- Correct: The office is in Cambridge, Massachusetts

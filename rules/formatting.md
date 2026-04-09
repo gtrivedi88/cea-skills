@@ -1504,4 +1504,59 @@ In video audio/transcript, use a word (not a number) for the month when referrin
 `IBM-Format-249` | **suggestion** | Source: IBM Style p83 (video)
 In videos, use full-sentence introductions for lists in audio, transcript, and captions. Question-style headings are permitted but should not be overused.
 
+`IBM-Format-250` | **warning** | Source: IBM Style p117 (punctuation symbol names)
+Use standard names for punctuation marks and special characters. Use "asterisk" not "star"; "braces" not "curly brackets"; "forward slash" not "slash/virgule/solidus"; "exclamation point" not "exclamation mark/bang"; "parentheses" not "brackets" (US English); "period" not "full stop."
+- Incorrect: Click the star icon; Enter values in curly brackets
+- Correct: Click the asterisk icon; Enter values in braces
+
+`IBM-Format-251` | **warning** | Source: IBM Style p118 (multiplication in prose)
+Do not use "x" or numerals with "x" to express multiplication factors in general text. Spell out the multiplier.
+- Incorrect: The server is 4x faster than the previous model
+- Correct: The server is four times faster than the previous model
+
+`IBM-Format-252` | **suggestion** | Source: IBM Style p193 (in-sentence enumerations)
+Avoid in-sentence enumerations in technical information. Prefer vertical lists for series of items.
+- Incorrect: The system supports three modes: batch, interactive, and real-time
+- Correct: The system supports three modes: (presented as a bulleted list)
+
+`IBM-Format-253` | **suggestion** | Source: IBM Style p193 (semantic list tagging)
+Use correct semantic list element types in your authoring tool. In DITA, use `<parml>` for parameter lists, not `<dl>` or `<ol>`.
+- Incorrect: Using a `<dl>` tag for a parameter list in DITA
+- Correct: Using a `<parml>` tag for a parameter list in DITA
+
+`IBM-Format-254` | **suggestion** | Source: IBM Style p197 (alphabetization punctuation)
+When alphabetizing, ignore hyphens, slashes, and apostrophes and treat the item as a single word.
+- Incorrect: Sorting "e-mail" before "eagle" because of the hyphen
+- Correct: Sorting "e-mail" as "email" and placing it after "eagle"
+
+`IBM-Format-255` | **suggestion** | Source: IBM Style p197 (alphabetization sort order)
+Sort special characters first (by Unicode sequence), then numeric entries (ascending), then alphabetic entries.
+- Incorrect: Mixing numeric and alphabetic entries without a clear order
+- Correct: #define, @param, 128-bit, 256-bit, address, bitmap
+
+`IBM-Format-256` | **warning** | Source: IBM Style p200-202 (message types)
+Warning messages alert users to potentially unwanted consequences of an action. Informational messages provide status; include "No action is required" when no user action is needed. Success messages should avoid excessive enthusiasm.
+- Incorrect: Warning: Error! Something went wrong; Info: Done
+- Correct: Warning: Deleting this file also removes all associated backups. Do you want to continue?; The import completed successfully. No action is required.
+
+`IBM-Format-257` | **suggestion** | Source: IBM Style p202 (audience-tiered messages)
+Tier message wording by audience expertise level. Use technical terms for administrators; use simplified wording for nonadministrators.
+- Incorrect: Using "target object store" in an end-user error message
+- Correct: Administrator message: "The target object store is unavailable"; End-user message: "The file you requested does not exist"
+
+`IBM-Format-258` | **suggestion** | Source: IBM Style p86 (abbreviations with numbers)
+Do not abbreviate a unit of measurement when no numeric value is present. Spell out the unit.
+- Incorrect: Record the size of the package in mm
+- Correct: Record the size of the package in millimeters
+
+`IBM-Format-259` | **suggestion** | Source: IBM Style p50 (version identifiers)
+Use a version identifier prefix (e.g., "V11.0") in product version notices, not just the bare number.
+- Incorrect: IBM Cognos Analytics 11.0
+- Correct: IBM Cognos Analytics V11.0
+
+`IBM-Format-260` | **suggestion** | Source: IBM Style p150 (globalized date/time UIs)
+For globalized UIs, use the Carbon Design System date picker component or ISO 8601 format for date and time fields when globalization is not possible.
+- Incorrect: A text field with placeholder "MM/DD/YYYY" for international users
+- Correct: A date picker component or ISO 8601 format (YYYY-MM-DD) for international users
+
 ---

@@ -827,4 +827,24 @@ IBM Style page: 83
 IBM Style page: 83
 **Video presenters and first person**: Presenters who are visible can introduce themselves using first person but should not use first person elsewhere. Content should focus on the material and viewer.
 
+**IBM-Tech-167** | **suggestion** | Source: IBM Style p52
+**UI icon references**: Reference UI icons by their tooltip name followed by the element type (e.g., "the Settings menu"). If no tooltip exists, use a generic description of the icon (e.g., "the menu icon").
+- Incorrect: Click the hamburger menu; Click the three-dot icon
+- Correct: Click the Navigation menu; Click the overflow menu icon
+
+**IBM-Tech-168** | **suggestion** | Source: IBM Style p61-62
+**AI assistant first-person pronouns**: First-person pronouns (I, me, my) are permitted in AI assistant utterances, provided the AI assistant is clearly identified as non-human. The assistant must not claim to be a person.
+- Incorrect: An AI chatbot using "I" without any disclosure that it is AI
+- Correct: "I'm Aria, an AI assistant. I can help you find the information you need."
+
+**IBM-Tech-169** | **warning** | Source: IBM Style p61-62
+**AI assistant self-identification**: AI assistant introductory dialog must identify the assistant as AI, not a human. Establish identity and purpose in the initial greeting.
+- Incorrect: "I'm Sally. What can I help you with today?" (no AI identification)
+- Correct: "I'm Sally, an AI assistant that can answer your questions about Example Company's insurance policies."
+
+**IBM-Tech-170** | **warning** | Source: IBM Style p68
+**Programming terms as generic terms**: Do not use programming commands, product entity names, or UI labels as generic verbs or nouns in running text. This misuse confuses readers and causes translation problems.
+- Incorrect: DROP the object from the database; The module is LOADed into memory
+- Correct: To delete an object, issue the DROP statement; The module is loaded into memory
+
 ---

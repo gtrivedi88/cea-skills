@@ -4963,3 +4963,1356 @@ Always lowercase "z." On first occurrence, include "IBM" before the term. When z
 
 `IBM-Word-1299` | **Zulu time** | prohibited | Source: IBM
 Do not use. Use "Coordinated Universal Time" or "UTC."
+
+`IBM-Word-1300` | **adapter card** | prohibited | Source: IBM
+Do not use. Use "adapter" or "card," whichever is appropriate.
+
+`IBM-Word-1301` | **agent** | caution | Source: IBM
+Do not confuse client/server model with agent/manager model. Clients depend on servers; agents depend on managers.
+
+`IBM-Word-1302` | **ANS** | prohibited | Source: IBM
+Do not abbreviate "American National Standard." Write the standard's subject name.
+
+`IBM-Word-1303` | **API documentation** | preferred | Source: IBM
+Use instead of "Javadoc" when referring to API reference output.
+
+`IBM-Word-1304` | **application program interface** | prohibited | Source: IBM
+Use "application programming interface."
+
+`IBM-Word-1305` | **article-based information** | prohibited | Source: IBM
+Use "topic-based information."
+
+`IBM-Word-1306` | **assembler language** | caution | Source: IBM
+Use only for IBM products with "Assembler" in the name. Otherwise use "assembly language."
+
+`IBM-Word-1307` | **attention notice** | preferred | Source: IBM
+Use instead of "warning notice."
+
+`IBM-Word-1308` | **authorized dealer** | prohibited | Source: IBM
+Use "IBM reseller."
+
+`IBM-Word-1309` | **auxiliary storage** | preferred | Source: IBM
+Use instead of "offline storage" or "secondary storage."
+
+`IBM-Word-1310` | **best-of-breed** | prohibited | Source: IBM
+Use "best in class" or "best in industry." Unsubstantiated claims can cause legal problems.
+
+`IBM-Word-1311` | **biodegradable** | caution | Source: IBM
+Do not use for environmental claims unless substantiated and approved by legal.
+
+`IBM-Word-1312` | **bitness** | prohibited | Source: IBM
+Use "bit version" or "bit value."
+
+`IBM-Word-1313` | **Bluemix** | prohibited | Source: IBM
+Use "IBM Cloud."
+
+`IBM-Word-1314` | **bluewash** | prohibited | Source: IBM
+Internal jargon. Do not use in external information.
+
+`IBM-Word-1315` | **BP** | prohibited | Source: IBM
+Do not abbreviate "Business Partner." Use "IBM Business Partner" on first use, then "Business Partner."
+
+`IBM-Word-1316` | **breadcrumbing** | prohibited | Source: IBM
+Use "breadcrumb trail."
+
+`IBM-Word-1317` | **Business Partner** | caution | Source: IBM
+Capitalize when referring to IBM Business Partner. Lowercase "business partner" for generic partnerships.
+
+`IBM-Word-1318` | **C2C** | caution | Source: IBM
+Spell out "consumer-to-consumer" on first use.
+
+`IBM-Word-1319` | **carbon footprint** | caution | Source: IBM
+Environmental claim. Do not use unless substantiated and approved by legal.
+
+`IBM-Word-1320` | **carbon neutral** | caution | Source: IBM
+Environmental claim. Do not use unless substantiated and approved by legal.
+
+`IBM-Word-1321` | **child topic** | caution | Source: IBM
+Do not refer to child topics in product documentation. Use the specific topic title.
+
+`IBM-Word-1322` | **class of service** | caution | Source: IBM
+Noun: three words. Adjective: hyphenated "class-of-service." Plural: "classes of service."
+
+`IBM-Word-1323` | **client** | caution | Source: IBM
+Use for company/individual who purchases directly. Use "customer" for general users in B2C context.
+
+`IBM-Word-1324` | **climate friendly** | caution | Source: IBM
+Environmental claim. Do not use unless substantiated and approved by legal.
+
+`IBM-Word-1325` | **cold boot** | prohibited | Source: IBM
+Use "cold start" (noun, two words). Do not use "cold start" as a verb.
+
+`IBM-Word-1326` | **command prompt** | caution | Source: IBM
+Use for Windows. Use "command line" for non-Windows or multi-OS contexts.
+
+`IBM-Word-1327` | **comment out** | preferred | Source: IBM
+Use for adding characters to indicate code should not be compiled.
+
+`IBM-Word-1328` | **compile** | caution | Source: IBM
+Use as verb only (except "compile time"). Noun: "compilation." Adjective: "compilation" (e.g., "compilation options").
+
+`IBM-Word-1329` | **complete** | caution | Source: IBM
+Use only as transitive verb. Not "the program completes" but "the program completes the operation."
+
+`IBM-Word-1330` | **componentization** | caution | Source: IBM
+Use only when part of existing product terminology. Otherwise use "component-based development."
+
+`IBM-Word-1331` | **compress** | preferred | Source: IBM
+Use instead of "gzip," "jar," "tar," or "zip" as verbs. "zip" and "ZIP" are trademarks.
+
+`IBM-Word-1332` | **compute** | caution | Source: IBM
+Use as adjective/noun only for cloud infrastructure ("compute resource"). Otherwise use "computation."
+
+`IBM-Word-1333` | **concurrent peripheral processing** | prohibited | Source: IBM
+Use "spooling."
+
+`IBM-Word-1334` | **console** | caution | Source: IBM
+Do not use interchangeably with "workstation" or "terminal."
+
+`IBM-Word-1335` | **consume** | caution | Source: IBM
+Use "use" when possible. "Consume" acceptable only when part of product terminology.
+
+`IBM-Word-1336` | **consumer** | caution | Source: IBM
+In marketing, use for general user. Do not use for direct purchasers (use "client").
+
+`IBM-Word-1337` | **context-sensitive help** | preferred | Source: IBM
+Use instead of "contextual help." When addressing users, just use "help."
+
+`IBM-Word-1338` | **control-click** | prohibited | Source: IBM
+Use "Press Ctrl and click."
+
+`IBM-Word-1339` | **conversion** | preferred | Source: IBM
+Use instead of "translation" for data format changes.
+
+`IBM-Word-1340` | **converter** | preferred | Source: IBM
+Not "convertor."
+
+`IBM-Word-1341` | **copybook** | preferred | Source: IBM
+One word. Not "copy book."
+
+`IBM-Word-1342` | **corporate brand** | preferred | Source: IBM
+Use instead of "masterbrand."
+
+`IBM-Word-1343` | **corrupt** | caution | Source: IBM
+Use only as verb. Adjective: "corrupted" (e.g., "The file is corrupted").
+
+`IBM-Word-1344` | **COVID-19** | preferred | Source: IBM
+Uppercase, hyphenated.
+
+`IBM-Word-1345` | **CPO** | prohibited | Source: IBM
+Use "spooling."
+
+`IBM-Word-1346` | **cross-sell** | preferred | Source: IBM
+Hyphenated as adjective, noun, and verb.
+
+`IBM-Word-1347` | **CRUD** | prohibited | Source: IBM
+Use "create, retrieve, update, and delete."
+
+`IBM-Word-1348` | **C-suite** | preferred | Source: IBM
+Hyphenated, capital C, lowercase s.
+
+`IBM-Word-1349` | **customer** | caution | Source: IBM
+Use for general users in B2C context. For direct purchasers, use "client."
+
+`IBM-Word-1350` | **customer engineer** | prohibited | Source: IBM
+Obsolete. Use "IBM service representative."
+
+`IBM-Word-1351` | **cyber** | caution | Source: IBM
+Closed compound: cyberattack, cybersecurity. Exception: "cyber resilience" (two words, before "r").
+
+`IBM-Word-1352` | **DASD** | caution | Source: IBM
+Use only when more specific term unavailable. Prefer "hard disk drive" or specific device name.
+
+`IBM-Word-1353` | **data file** | preferred | Source: IBM
+Two words. Not "datafile."
+
+`IBM-Word-1354` | **data flow** | preferred | Source: IBM
+Two words. Not "dataflow."
+
+`IBM-Word-1355` | **data mart** | preferred | Source: IBM
+Two words. Not "datamart."
+
+`IBM-Word-1356` | **data pool** | preferred | Source: IBM
+Two words. Not "datapool."
+
+`IBM-Word-1357` | **data set** | caution | Source: IBM
+Use "data set" only if existing product terminology. Otherwise use "dataset."
+
+`IBM-Word-1358` | **data sheet** | preferred | Source: IBM
+Two words. Not "datasheet."
+
+`IBM-Word-1359` | **data source** | caution | Source: IBM
+Two words. Use "datasource" only if existing product terminology.
+
+`IBM-Word-1360` | **data store** | caution | Source: IBM
+Two words. Use "datastore" only in VMware contexts.
+
+`IBM-Word-1361` | **data type** | preferred | Source: IBM
+Two words. Use "datatype" only as variable name.
+
+`IBM-Word-1362` | **datum** | prohibited | Source: IBM
+Use "data" as singular noun with singular verb.
+
+`IBM-Word-1363` | **daughterboard** | prohibited | Source: IBM
+Use specific name or function of the plug-in adapter.
+
+`IBM-Word-1364` | **Day 0** | preferred | Source: IBM
+Uppercase D. Design phase of operation lifecycle.
+
+`IBM-Word-1365` | **Day 1** | preferred | Source: IBM
+Uppercase D. Deployment stage of operation lifecycle.
+
+`IBM-Word-1366` | **Day 2** | preferred | Source: IBM
+Uppercase D. Maintenance stage of operation lifecycle.
+
+`IBM-Word-1367` | **Daylight Saving Time** | preferred | Source: IBM
+Initial uppercase, "Saving" singular. Not "daylight savings time."
+
+`IBM-Word-1368` | **Db2** | preferred | Source: IBM
+Uppercase D, lowercase b and 2. Rebranded from "DB2" in July 2017.
+
+`IBM-Word-1369` | **DD statement** | preferred | Source: IBM
+Write as shown. "ddname" for name of DD statement (all lowercase). Not "DDNAME."
+
+`IBM-Word-1370` | **deallocate** | preferred | Source: IBM
+Not "unallocate."
+
+`IBM-Word-1371` | **debias** | preferred | Source: IBM
+One word. Not "de-bias."
+
+`IBM-Word-1372` | **deblock** | caution | Source: IBM
+Use "unblock" except in CICS context where "deblock" is standard.
+
+`IBM-Word-1373` | **decompilation** | preferred | Source: IBM
+Use for reverse process of compilation.
+
+`IBM-Word-1374` | **decompress** | caution | Source: IBM
+Use only for converting compressed data. "Decompressed" = was compressed. "Uncompressed" = never compressed.
+
+`IBM-Word-1375` | **deconfigure** | prohibited | Source: IBM
+Use "unconfigure."
+
+`IBM-Word-1376` | **decrypted** | caution | Source: IBM
+Use for data previously encrypted. Use "unencrypted" for data never encrypted.
+
+`IBM-Word-1377` | **deinstallation** | prohibited | Source: IBM
+Use "uninstallation."
+
+`IBM-Word-1378` | **demilitarized zone** | prohibited | Source: IBM
+Use "DMZ." Explain at first occurrence.
+
+`IBM-Word-1379` | **demon** | prohibited | Source: IBM
+Use "daemon" for unattended programs.
+
+`IBM-Word-1380` | **demo** | caution | Source: IBM
+Use only when conversational tone is appropriate. Otherwise "demonstration."
+
+`IBM-Word-1381` | **demount** | prohibited | Source: IBM
+Use "dismount" (Windows) or "unmount" (UNIX/hardware).
+
+`IBM-Word-1382` | **deploy** | caution | Source: IBM
+Do not use as adjective. "The deploy code" should be "the deployment code."
+
+`IBM-Word-1383` | **deregister** | prohibited | Source: IBM
+Use "unregister."
+
+`IBM-Word-1384` | **descendant** | preferred | Source: IBM
+Not "descendent."
+
+`IBM-Word-1385` | **designed to** | caution | Source: IBM
+Do not use for concrete product functions. "Product X is designed to provide Y" should be "Product X provides Y."
+
+`IBM-Word-1386` | **design thinking** | caution | Source: IBM
+Use capitalized "IBM Design Thinking" for IBM's framework. Not "DT."
+
+`IBM-Word-1387` | **destroy** | caution | Source: IBM
+Do not use for database removal. Use "delete from the database."
+
+`IBM-Word-1388` | **developerWorks** | prohibited | Source: IBM
+Use "IBM Developer."
+
+`IBM-Word-1389` | **DevOps** | preferred | Source: IBM
+Uppercase D and O.
+
+`IBM-Word-1390` | **DevSecOps** | preferred | Source: IBM
+Uppercase D, S, and O.
+
+`IBM-Word-1391` | **dev test** | prohibited | Source: IBM
+Use "development and testing." "dev/test" only if established terminology.
+
+`IBM-Word-1392` | **diagnostic** | caution | Source: IBM
+Adjective only. Noun: "diagnostics."
+
+`IBM-Word-1393` | **dial-up** | caution | Source: IBM
+Hyphenated adjective only. Not a noun.
+
+`IBM-Word-1394` | **different to** | prohibited | Source: IBM
+Use "different from."
+
+`IBM-Word-1395` | **dismount** | caution | Source: IBM
+Use for Windows. Use "unmount" for UNIX/hardware. Not "demount."
+
+`IBM-Word-1396` | **disruptor** | preferred | Source: IBM
+Not "disrupter."
+
+`IBM-Word-1397` | **DMZ** | preferred | Source: IBM
+Use instead of "demilitarized zone" or "perimeter network."
+
+`IBM-Word-1398` | **doc** | caution | Source: IBM
+Use only if product has established this usage. Otherwise "documentation."
+
+`IBM-Word-1399` | **dos and don'ts** | preferred | Source: IBM
+No apostrophe before "s" in either word.
+
+`IBM-Word-1400` | **DOS environment** | prohibited | Source: IBM
+Use "DOS session." Not "virtual DOS machine."
+
+`IBM-Word-1401` | **dotted decimal** | preferred | Source: IBM
+Two words, not hyphenated.
+
+`IBM-Word-1402` | **double-byte** | preferred | Source: IBM
+Hyphenated. Not "double byte."
+
+`IBM-Word-1403` | **double quotation mark** | preferred | Source: IBM
+Not "double quote" or "double quote mark."
+
+`IBM-Word-1404` | **doubleword** | preferred | Source: IBM
+One word. Not "double word" or "double-word."
+
+`IBM-Word-1405` | **down-level** | prohibited | Source: IBM
+Use "earlier," "previous," or "not at the latest level."
+
+`IBM-Word-1406` | **downtime** | preferred | Source: IBM
+One word. Not "down time."
+
+`IBM-Word-1407` | **downward compatible** | prohibited | Source: IBM
+Use "compatible with earlier versions."
+
+`IBM-Word-1408` | **drag-and-drop** | caution | Source: IBM
+Adjective: hyphenated. Verb: use "drag" alone.
+
+`IBM-Word-1409` | **drill down** | caution | Source: IBM
+Verb (two words) only in BI context. Noun/adjective forms prohibited. Otherwise use "navigate."
+
+`IBM-Word-1410` | **drill up** | caution | Source: IBM
+Same as drill down. Verb only in BI context.
+
+`IBM-Word-1411` | **DT** | prohibited | Source: IBM
+Use "design thinking."
+
+`IBM-Word-1412` | **dump** | caution | Source: IBM
+Include modifier "memory" (e.g., "memory dump"). Avoid offensive phrasing.
+
+`IBM-Word-1413` | **dump file** | preferred | Source: IBM
+Two words. Not "dumpfile."
+
+`IBM-Word-1414` | **DVD drive** | caution | Source: IBM
+Use appropriate form based on read/write capabilities: DVD-ROM, DVD-ROM drive, DVD-RW drive.
+
+`IBM-Word-1415` | **e-business** | prohibited | Source: IBM
+IBM no longer associates this term with IBM products or services.
+
+`IBM-Word-1416` | **e-care** | prohibited | Source: IBM
+Trademark of another company. Use "eSupport" internally.
+
+`IBM-Word-1417` | **Eclipse** | preferred | Source: IBM
+Use "Eclipse." Not "IBM Eclipse SDK" or "IES."
+
+`IBM-Word-1418` | **eco-friendly** | caution | Source: IBM
+Do not use for environmental claims unless substantiated and approved by legal.
+
+`IBM-Word-1419` | **e-discovery** | preferred | Source: IBM
+Hyphenated, lowercase. Exception for product names using "eDiscovery."
+
+`IBM-Word-1420` | **EJB** | caution | Source: IBM
+Use only as adjective ("EJB server"). Artifacts are "enterprise beans," not "EJBs."
+
+`IBM-Word-1421` | **enter** | caution | Source: IBM
+Use for text fields. For commands, use "type," "enter," "issue," or "run." Be consistent.
+
+`IBM-Word-1422` | **environmentally friendly** | caution | Source: IBM
+Do not use for environmental claims unless substantiated and approved by legal.
+
+`IBM-Word-1423` | **eSupport** | caution | Source: IBM
+Internal only. Customer-facing: "IBM Software Support" or "IBM Hardware Support."
+
+`IBM-Word-1424` | **exit** | caution | Source: IBM
+Do not use to mean "exit routine" or "exit program." Use as noun only for point where control exits.
+
+`IBM-Word-1425` | **fix pack** | caution | Source: IBM
+Two words. Initial caps only in product name or specific reference ("Fix Pack 2").
+
+`IBM-Word-1426` | **FOD** | prohibited | Source: IBM
+Use "Files On-Demand."
+
+`IBM-Word-1427` | **free** | caution | Source: IBM
+Do not use for product pricing without legal approval. Use "at no cost" or "without charge."
+
+`IBM-Word-1428` | **free of** | caution | Source: IBM
+Do not use for environmental features unless substantiated and approved by legal.
+
+`IBM-Word-1429` | **future-proof** | caution | Source: IBM
+Do not use in product benefit statements designed to persuade purchase.
+
+`IBM-Word-1430` | **geo** | prohibited | Source: IBM
+Do not use in customer content for "geographical area." Use explicit wording.
+
+`IBM-Word-1431` | **green** | caution | Source: IBM
+Do not use for environmental features unless substantiated and approved by legal.
+
+`IBM-Word-1432` | **green screen** | caution | Source: IBM
+Use more precise term: "3270 application," "character-based interface."
+
+`IBM-Word-1433` | **GUI** | caution | Source: IBM
+Avoid "in the GUI, do this." Refer to specific UI parts (window, field, pane).
+
+`IBM-Word-1434` | **headless** | caution | Source: IBM
+Use only when part of product terminology. Use "from a command prompt" otherwise.
+
+`IBM-Word-1435` | **Hong Kong** | caution | Source: IBM
+Never include "country." Refer as "Hong Kong SAR of the PRC."
+
+`IBM-Word-1436` | **hot fix** | prohibited | Source: IBM
+For IBM: use "interim fix" or "fix pack." "hotfix" only for Microsoft.
+
+`IBM-Word-1437` | **IBM Business Partner** | preferred | Source: IBM
+Full trademark name on first occurrence. "Business Partner" on subsequent.
+
+`IBM-Word-1438` | **IBM Cloud** | preferred | Source: IBM
+Do not use "the" with IBM Cloud product names.
+
+`IBM-Word-1439` | **IBM Design Thinking** | preferred | Source: IBM
+Write as shown. Not "IBM DT" or "DT."
+
+`IBM-Word-1440` | **IBM Documentation** | preferred | Source: IBM
+Use instead of "IBM Knowledge Center." Initial uppercase D.
+
+`IBM-Word-1441` | **IBMer** | caution | Source: IBM
+Use only in internal communications or approved external messaging.
+
+`IBM-Word-1442` | **InstallShield** | prohibited | Source: IBM
+Registered trademark. Use "installation program" or "installation wizard."
+
+`IBM-Word-1443` | **interim fix** | preferred | Source: IBM
+Two words, lowercase. Do not abbreviate.
+
+`IBM-Word-1444` | **IPL** | caution | Source: IBM
+Avoid as verb. Use "restart the system."
+
+`IBM-Word-1445` | **just** | caution | Source: IBM
+Do not use to mean "only." Use "only" instead.
+
+`IBM-Word-1446` | **Kyndryl** | preferred | Source: IBM
+Uppercase K. Independent company from IBM GTS spin-off.
+
+`IBM-Word-1447` | **Macao** | caution | Source: IBM
+Never include "country." Refer as "Macao SAR of the PRC."
+
+`IBM-Word-1448` | **machine** | caution | Source: IBM
+Use specific term (workstation, computer, server). Mainframe: use "system."
+
+`IBM-Word-1449` | **machine learning** | preferred | Source: IBM
+Two words, unhyphenated.
+
+`IBM-Word-1450` | **main directory** | prohibited | Source: IBM
+Do not use. Use "root directory."
+
+`IBM-Word-1451` | **makefile** | preferred | Source: IBM
+One word. Do not use "make file."
+
+`IBM-Word-1452` | **manipulation button** | prohibited | Source: IBM
+Do not use. Use "right mouse button."
+
+`IBM-Word-1453` | **map** | caution | Source: IBM
+In string processing, "map" means to convert characters to a single case for display. Contrast with "fold."
+
+`IBM-Word-1454` | **market** | caution | Source: IBM
+Do not use "market" to mean "marketplace" or "market segment."
+
+`IBM-Word-1455` | **mashup** | preferred | Source: IBM
+One word (noun). Do not use as a verb; use "create" instead.
+
+`IBM-Word-1456` | **medium** | caution | Source: IBM
+Singular form. The plural is "media." Rewrite to specify the type of medium when possible.
+
+`IBM-Word-1457` | **megaflop** | preferred | Source: IBM
+Lowercase. The plural is "megaflops." Do not use as a compound adjective.
+
+`IBM-Word-1458` | **menu bar** | preferred | Source: IBM
+Two words. Do not use "menubar."
+
+`IBM-Word-1459` | **metro** | caution | Source: IBM
+Abbreviation for "metropolitan." Spell out on first use if the audience might be unfamiliar with the abbreviation.
+
+`IBM-Word-1460` | **mice** | preferred | Source: IBM
+Plural of "mouse."
+
+`IBM-Word-1461` | **microcomputer** | prohibited | Source: IBM
+Do not use. Use "personal computer" or "PC."
+
+`IBM-Word-1462` | **middleware** | preferred | Source: IBM
+One word, unhyphenated.
+
+`IBM-Word-1463` | **midmarket** | preferred | Source: IBM
+One word, lowercase. Use "Mid-Market" only for the IBM Program Framework.
+
+`IBM-Word-1464` | **mixed case** | caution | Source: IBM
+Hyphenate before a noun: "mixed-case password."
+
+`IBM-Word-1465` | **mobile** | caution | Source: IBM
+Use only as a general term for laptops and handheld devices.
+
+`IBM-Word-1466` | **motherboard** | prohibited | Source: IBM
+Do not use. Use "system board."
+
+`IBM-Word-1467` | **mount point** | preferred | Source: IBM
+Two words. Do not use "mountpoint."
+
+`IBM-Word-1468` | **mouse button 1** | prohibited | Source: IBM
+Do not use. Use "left mouse button."
+
+`IBM-Word-1469` | **mouse button 2** | prohibited | Source: IBM
+Do not use. Use "right mouse button."
+
+`IBM-Word-1470` | **move** | preferred | Source: IBM
+Use for cursor movement. Do not use "position."
+
+`IBM-Word-1471` | **multichannel** | preferred | Source: IBM
+One word. Do not use "multi-channel."
+
+`IBM-Word-1472` | **multi-core** | preferred | Source: IBM
+Hyphenated, consistent with "dual-core" and "quad-core."
+
+`IBM-Word-1473` | **multifactor** | preferred | Source: IBM
+One word, unhyphenated.
+
+`IBM-Word-1474` | **multijobbing** | prohibited | Source: IBM
+Do not use. Use "multitasking."
+
+`IBM-Word-1475` | **multimedia** | preferred | Source: IBM
+One word.
+
+`IBM-Word-1476` | **multitasking** | preferred | Source: IBM
+Use instead of "multijobbing."
+
+`IBM-Word-1477` | **multitiered** | preferred | Source: IBM
+One word. Do not use "multi-tier" or "multi-tiered."
+
+`IBM-Word-1478` | **M.V.** | prohibited | Source: IBM
+Do not use. Use "major vector."
+
+`IBM-Word-1479` | **name server** | preferred | Source: IBM
+Two words. Do not use "nameserver."
+
+`IBM-Word-1480` | **name-value pair** | preferred | Source: IBM
+Hyphenate "name-value."
+
+`IBM-Word-1481` | **national language support** | prohibited | Source: IBM
+Do not use. Use "globalization."
+
+`IBM-Word-1482` | **native** | caution | Source: IBM
+Use only if part of product terminology (for example, "cloud native"). Otherwise, use "local" or "default."
+
+`IBM-Word-1483` | **navigation** | caution | Source: IBM
+Do not use as a noun for an interface area. Use only as an adjective (for example, "navigation tree").
+
+`IBM-Word-1484` | **near real-time** | caution | Source: IBM
+Provide specific information about speed or duration. Use for a short but perceptible delay.
+
+`IBM-Word-1485` | **network-centric computing** | prohibited | Source: IBM
+Do not use. Use "network computing."
+
+`IBM-Word-1486` | **new-collar** | caution | Source: IBM
+Lowercase, hyphenated. Use "New Collar" only for the IBM program name.
+
+`IBM-Word-1487` | **newline** | preferred | Source: IBM
+One word. Do not use "new-line."
+
+`IBM-Word-1488` | **news feed** | preferred | Source: IBM
+Two words. Do not use "newsfeed."
+
+`IBM-Word-1489` | **newton-meter** | preferred | Source: IBM
+Hyphenated.
+
+`IBM-Word-1490` | **nextgen** | prohibited | Source: IBM
+Do not use. "Nextgen" is a trademark. Use "next generation."
+
+`IBM-Word-1491` | **NFS** | preferred | Source: IBM
+Stands for "Network File System." Do not use "network file server."
+
+`IBM-Word-1492` | **non-English** | caution | Source: IBM
+Do not use. Write "in languages other than English."
+
+`IBM-Word-1493` | **non-IBM** | caution | Source: IBM
+Use for non-IBM products. Do not use for IBM Business Partner products.
+
+`IBM-Word-1494` | **nonpageable** | preferred | Source: IBM
+Technical memory term: storage that cannot be paged out.
+
+`IBM-Word-1495` | **nonrecoverable** | prohibited | Source: IBM
+Do not use. Use "unrecoverable."
+
+`IBM-Word-1496` | **non-toxic** | caution | Source: IBM
+Environmental claim. Do not use unless substantiated and approved by legal.
+
+`IBM-Word-1497` | **normally** | preferred | Source: IBM
+Use for "in a manner that does not deviate from standard."
+
+`IBM-Word-1498` | **notebook** | caution | Source: IBM
+Use for a UI element that resembles a physical notebook with pages and tabs.
+
+`IBM-Word-1499` | **NULL** | caution | Source: IBM
+Uppercase only for a keyword or user input. Prefer lowercase "null." Use as an adjective only.
+
+`IBM-Word-1500` | **numeric** | caution | Source: IBM
+Means "of or relating to numbers." Use "numerical" when referring to order or range. Do not interchange.
+
+`IBM-Word-1501` | **O2C** | preferred | Source: IBM
+Spell out "order to cash" on first use. Do not use "OTC."
+
+`IBM-Word-1502` | **object oriented** | caution | Source: IBM
+Hyphenate before a noun: "object-oriented programming."
+
+`IBM-Word-1503` | **obsolete** | caution | Source: IBM
+Use only as a transitive verb. Consider "This version replaces previous versions."
+
+`IBM-Word-1504` | **offboarding** | preferred | Source: IBM
+One word. Do not use "off-boarding."
+
+`IBM-Word-1505` | **offensive security researcher** | preferred | Source: IBM
+Use instead of "white hat hacker."
+
+`IBM-Word-1506` | **offline** | preferred | Source: IBM
+One word. Do not use "off-line" or "off line."
+
+`IBM-Word-1507` | **offline storage** | prohibited | Source: IBM
+Do not use. Use "auxiliary storage."
+
+`IBM-Word-1508` | **offload** | preferred | Source: IBM
+One word. Do not use "off-load" or "off load."
+
+`IBM-Word-1509` | **off of** | prohibited | Source: IBM
+Do not use. Use "off," "off from," or "from."
+
+`IBM-Word-1510` | **offshore** | caution | Source: IBM
+As an adjective, use only for coastal location. As a verb, do not use; use "moving to another country."
+
+`IBM-Word-1511` | **offsite** | preferred | Source: IBM
+One word. Do not use "off-site" or "off site."
+
+`IBM-Word-1512` | **omnichannel** | preferred | Source: IBM
+One word. Do not use "omni-channel."
+
+`IBM-Word-1513` | **onboarding** | preferred | Source: IBM
+One word. Do not use "on-boarding."
+
+`IBM-Word-1514` | **on-demand** | caution | Source: IBM
+As an adjective before a noun, hyphenate. As an adverb, use two words: "on demand."
+
+`IBM-Word-1515` | **online** | preferred | Source: IBM
+One word. Do not use "on-line" or "on line."
+
+`IBM-Word-1516` | **online help** | preferred | Source: IBM
+Two words, lowercase.
+
+`IBM-Word-1517` | **on prem** | preferred | Source: IBM
+Two words without a hyphen. As an adjective before a noun, hyphenate: "on-prem." Do not use "on premise."
+
+`IBM-Word-1518` | **on ramp** | prohibited | Source: IBM
+Do not use. Colloquial. Use "access method."
+
+`IBM-Word-1519` | **onsite** | preferred | Source: IBM
+One word. Do not use "on-site" or "on site."
+
+`IBM-Word-1520` | **OpenShift** | preferred | Source: IBM
+Uppercase O and S. Always specify "Red Hat" before "OpenShift."
+
+`IBM-Word-1521` | **org** | caution | Source: IBM
+Do not use to mean "organization" unless part of product nomenclature.
+
+`IBM-Word-1522` | **partner** | caution | Source: IBM
+Lowercase for generic use. As a verb, use "work closely with."
+
+`IBM-Word-1523` | **patch** | prohibited | Source: IBM
+Do not use for IBM software fixes. Use "fix," "interim fix," or "fix pack."
+
+`IBM-Word-1524` | **payer** | preferred | Source: IBM
+Use "payer," not "payor" (unless established product terminology requires it).
+
+`IBM-Word-1525` | **PCOMM** | prohibited | Source: IBM
+Do not use. Use "Personal Communications."
+
+`IBM-Word-1526` | **PDF** | caution | Source: IBM
+Do not use as a noun (for example, "Download the PDF"). Do not use "PDF format."
+
+`IBM-Word-1527` | **perform** | caution | Source: IBM
+Use specific verbs instead. For example, use "Install" instead of "Perform the installation."
+
+`IBM-Word-1528` | **perimeter network** | prohibited | Source: IBM
+Do not use. Use "DMZ."
+
+`IBM-Word-1529` | **permit** | caution | Source: IBM
+Do not use for inanimate objects granting abilities. Use "you can."
+
+`IBM-Word-1530` | **persist** | caution | Source: IBM
+Use only as an intransitive verb. Do not use "persist data."
+
+`IBM-Word-1531` | **petaflop** | preferred | Source: IBM
+Lowercase. The plural is "petaflops."
+
+`IBM-Word-1532` | **pharma** | caution | Source: IBM
+Do not use in technical documentation. Lowercase in marketing. Do not use as an adjective.
+
+`IBM-Word-1533` | **PL/I** | preferred | Source: IBM
+Uppercase I, not numeral 1.
+
+`IBM-Word-1534` | **planar** | caution | Source: IBM
+Do not use to mean "system board."
+
+`IBM-Word-1535` | **platform** | caution | Source: IBM
+Ambiguous. Use a specific term such as "operating system."
+
+`IBM-Word-1536` | **plug-in** | preferred | Source: IBM
+Hyphenated. Do not use "plugin."
+
+`IBM-Word-1537` | **PM** | preferred | Source: IBM
+Uppercase, no periods. Do not use "P.M." or "p.m."
+
+`IBM-Word-1538` | **POC** | preferred | Source: IBM
+Spell out "proof of concept" on first use.
+
+`IBM-Word-1539` | **podcast** | preferred | Source: IBM
+One word, lowercase. Do not use "Podcast" or "pod cast."
+
+`IBM-Word-1540` | **pop-up** | caution | Source: IBM
+Use only to specify a type of menu, list, or window. Do not use "popup."
+
+`IBM-Word-1541` | **post-quantum** | preferred | Source: IBM
+Hyphenated. Exception to prefix rules per NIST.
+
+`IBM-Word-1542` | **postal code** | preferred | Source: IBM
+Use unless the context is the US or Philippines, in which case use "ZIP code."
+
+`IBM-Word-1543` | **power down** | prohibited | Source: IBM
+Do not use. Use "power off" or "turn off."
+
+`IBM-Word-1544` | **power up** | prohibited | Source: IBM
+Do not use. Use "power on" or "turn on."
+
+`IBM-Word-1545` | **pow wow** | prohibited | Source: IBM
+Do not use. Sacred term. Use "meeting" or "brainstorming session."
+
+`IBM-Word-1546` | **practice** | preferred | Source: IBM
+Use "practice," not "practise."
+
+`IBM-Word-1547` | **preinstall** | preferred | Source: IBM
+Use instead of "preload."
+
+`IBM-Word-1548` | **preventive** | preferred | Source: IBM
+Use "preventive," not "preventative."
+
+`IBM-Word-1549` | **product manager** | caution | Source: IBM
+For IBM Systems and Cloud, use "product manager." For other IBM areas, use "offering manager."
+
+`IBM-Word-1550` | **program product** | prohibited | Source: IBM
+Do not use. Use "licensed program."
+
+`IBM-Word-1551` | **program temporary fix** | caution | Source: IBM
+IBM-specific capitalization rules apply. Use "interim fix" for non-IBM System products.
+
+`IBM-Word-1552` | **proven** | caution | Source: IBM
+Do not use to imply an unsubstantiated guarantee.
+
+`IBM-Word-1553` | **pseudocode** | preferred | Source: IBM
+One word. Do not use "pseudo code" or "pseudo-code."
+
+`IBM-Word-1554` | **publically** | prohibited | Source: IBM
+Do not use. Use "publicly."
+
+`IBM-Word-1555` | **publish/subscribe** | preferred | Source: IBM
+Use a forward slash. Do not use "publish-subscribe" or "pub/sub."
+
+`IBM-Word-1556` | **pull-down** | caution | Source: IBM
+Use only if specifying a type of menu or list. Do not use "pulldown."
+
+`IBM-Word-1557` | **Q&A** | preferred | Source: IBM
+Means "question and answer."
+
+`IBM-Word-1558` | **Q2C** | preferred | Source: IBM
+Spell out "quote to cash" on first use. Do not use "QTC."
+
+`IBM-Word-1559` | **quantum safe** | caution | Source: IBM
+Two words after a noun. Hyphenate before a noun: "quantum-safe algorithm."
+
+`IBM-Word-1560` | **quotation mark** | preferred | Source: IBM
+Use "quotation mark," not "quote mark" or "quotes."
+
+`IBM-Word-1561` | **radio button** | caution | Source: IBM
+Avoid unless distinguishing a control type. Refer to the control by its label.
+
+`IBM-Word-1562` | **reach out to** | caution | Source: IBM
+Use "contact" or "communicate with" instead.
+
+`IBM-Word-1563` | **readme** | preferred | Source: IBM
+Lowercase. Use as an adjective: "readme file." Do not use as a standalone noun ("the readme").
+
+`IBM-Word-1564` | **read-only** | preferred | Source: IBM
+Hyphenated.
+
+`IBM-Word-1565` | **read/write** | preferred | Source: IBM
+Use a forward slash. Do not use "read-write."
+
+`IBM-Word-1566` | **real time** | caution | Source: IBM
+As a noun, two words. As an adjective, hyphenate: "real-time." Use with legal caution.
+
+`IBM-Word-1567` | **reboot** | caution | Source: IBM
+Use "restart" where possible.
+
+`IBM-Word-1568` | **recommend** | caution | Source: IBM
+Avoid claims about performance, benefits, or future support.
+
+`IBM-Word-1569` | **re-create** | preferred | Source: IBM
+Hyphenated. "Recreate" means to take recreation.
+
+`IBM-Word-1570` | **Redbooks** | preferred | Source: IBM
+Always an adjective, capitalized, and plural. Use "IBM Redbooks" on first occurrence.
+
+`IBM-Word-1571` | **Redpaper** | preferred | Source: IBM
+One word, uppercase R.
+
+`IBM-Word-1572` | **refresh pack** | preferred | Source: IBM
+Two words. Use initial uppercase only in a product name.
+
+`IBM-Word-1573` | **rendezvous** | prohibited | Source: IBM
+Do not use. Trademarked by TIBCO in BPEL. Use "join."
+
+`IBM-Word-1574` | **re-occur** | prohibited | Source: IBM
+Do not use. Use "reoccur."
+
+`IBM-Word-1575` | **Republic of China** | prohibited | Source: IBM
+Do not use for Taiwan.
+
+`IBM-Word-1576` | **requestor** | prohibited | Source: IBM
+Do not use. Use "requester."
+
+`IBM-Word-1577` | **resource** | prohibited | Source: IBM
+Do not use as a verb. Use "apply," "allocate," "find," or "search."
+
+`IBM-Word-1578` | **respective** | prohibited | Source: IBM
+Rewrite to avoid using this word.
+
+`IBM-Word-1579` | **RHEL** | preferred | Source: IBM
+Abbreviation for Red Hat Enterprise Linux.
+
+`IBM-Word-1580` | **right-hand** | prohibited | Source: IBM
+Do not use. Use "right."
+
+`IBM-Word-1581` | **rightmost** | preferred | Source: IBM
+One word. Do not use "right-most."
+
+`IBM-Word-1582` | **right mouse button** | preferred | Source: IBM
+Use instead of "manipulation button" or "mouse button 2."
+
+`IBM-Word-1583` | **roadmap** | preferred | Source: IBM
+One word (except when referring to a city road map).
+
+`IBM-Word-1584` | **rocket science** | prohibited | Source: IBM
+Do not use to mean "difficult."
+
+`IBM-Word-1585` | **roll back** | caution | Source: IBM
+As a verb, two words. As a noun or adjective, one word: "rollback."
+
+`IBM-Word-1586` | **roll forward** | caution | Source: IBM
+As a verb, two words. As an adjective, one word: "rollforward."
+
+`IBM-Word-1587` | **round-robin scheduling** | preferred | Source: IBM
+Hyphenated. Do not use "round-robin task dispatching."
+
+`IBM-Word-1588` | **run** | preferred | Source: IBM
+Use for command line actions. Distinguish from "type" or "enter" for graphical fields.
+
+`IBM-Word-1589` | **runtime** | caution | Source: IBM
+As an adjective, one word. As a noun referring to a time concept, two words: "run time." As a noun referring to an environment, one word: "runtime."
+
+`IBM-Word-1590` | **sane** | prohibited | Source: IBM
+Not inclusive. Use "valid" or "verified."
+
+`IBM-Word-1591` | **sanity check** | prohibited | Source: IBM
+Not inclusive. Use "test," "evaluate," or "verify."
+
+`IBM-Word-1592` | **scalable** | preferred | Source: IBM
+Use "scalable," not "scaleable."
+
+`IBM-Word-1593` | **schemas** | preferred | Source: IBM
+Use "schemas," not "schemata."
+
+`IBM-Word-1594` | **screen** | caution | Source: IBM
+Use only for the physical display surface. Do not interchange with "pane," "page," "panel," or "window."
+
+`IBM-Word-1595` | **screencap** | prohibited | Source: IBM
+Do not use. Use "screen capture."
+
+`IBM-Word-1596` | **scrum leader** | preferred | Source: IBM
+Use unless the person has a Professional Scrum Master certification.
+
+`IBM-Word-1597` | **Severity** | preferred | Source: IBM
+Capitalize and write out on first reference with a numeral. Abbreviate to "Sev" on subsequent references.
+
+`IBM-Word-1598` | **Smarter Planet** | prohibited | Source: IBM
+Do not use. Retired IBM trademark.
+
+`IBM-Word-1599` | **squad of squads** | preferred | Source: IBM
+A collection of squads that share a common business or product area.
+
+`IBM-Word-1600` | **systems management** | preferred | Source: IBM
+Use "systems management" (plural). Not "system management."
+
+`IBM-Word-1601` | **tab** | caution | Source: IBM
+Do not use interchangeably with "pane," "page," "window," or "screen."
+
+`IBM-Word-1602` | **table space** | preferred | Source: IBM
+Two words. Not "tablespace."
+
+`IBM-Word-1603` | **Taiwan** | caution | Source: IBM
+Never use "country" with Taiwan. Do not use "ROC" or "Republic of China."
+
+`IBM-Word-1604` | **tap** | preferred | Source: IBM
+Use for handheld devices. Not "tap on."
+
+`IBM-Word-1605` | **tar** | prohibited | Source: IBM
+Do not use as a verb. Use "compress" or "archive."
+
+`IBM-Word-1606` | **tarball** | prohibited | Source: IBM
+Do not use. Use ".tar file."
+
+`IBM-Word-1607` | **taskbar** | preferred | Source: IBM
+One word. Not "task bar."
+
+`IBM-Word-1608` | **TCP/IP network** | prohibited | Source: IBM
+Do not use. Use "Internet Protocol network" or "IP network."
+
+`IBM-Word-1609` | **technology preview** | preferred | Source: IBM
+Use "technology preview" for IBM. Use "technical preview" only for companies that use that term.
+
+`IBM-Word-1610` | **technote** | prohibited | Source: IBM
+Do not use. Use "article" for IBM Support publications.
+
+`IBM-Word-1611` | **telco** | preferred | Source: IBM
+Lowercase. Spell out "telecommunications industry" on first use.
+
+`IBM-Word-1612` | **tenant** | preferred | Source: IBM
+Do not confuse with "tenet." A tenant uses hosted infrastructure. A tenet is a principle.
+
+`IBM-Word-1613` | **teraflop** | preferred | Source: IBM
+Lowercase. Follow the same rules as "petaflop."
+
+`IBM-Word-1614` | **test case** | preferred | Source: IBM
+Two words. Not "testcase."
+
+`IBM-Word-1615` | **thank you** | caution | Source: IBM
+Do not use in technical information. It is superfluous.
+
+`IBM-Word-1616` | **thin client** | caution | Source: IBM
+Noun: two words ("thin client"). Adjective before a noun: hyphenated ("thin-client").
+
+`IBM-Word-1617` | **third-party software vendor** | prohibited | Source: IBM
+Do not use. Use "independent software vendor."
+
+`IBM-Word-1618` | **through** | caution | Source: IBM
+Do not use to mean "by using." Not "thru."
+
+`IBM-Word-1619` | **throw** | caution | Source: IBM
+Use only in programming language documentation. Otherwise use "produce an error."
+
+`IBM-Word-1620` | **timebox** | preferred | Source: IBM
+One word. Not "time box."
+
+`IBM-Word-1621` | **timeline** | preferred | Source: IBM
+One word. Not "time line."
+
+`IBM-Word-1622` | **timeout** | caution | Source: IBM
+Verb: "time out" (two words). Noun or adjective: "timeout" (one word). Not "time-out."
+
+`IBM-Word-1623` | **time slice** | preferred | Source: IBM
+Two words. Not "timeslice."
+
+`IBM-Word-1624` | **timestamp** | preferred | Source: IBM
+One word. Not "time stamp."
+
+`IBM-Word-1625` | **time-tested** | prohibited | Source: IBM
+Do not use. Implies a claim of reliability. Legal risk.
+
+`IBM-Word-1626` | **time zone** | preferred | Source: IBM
+Two words. Not "timezone."
+
+`IBM-Word-1627` | **toast** | prohibited | Source: IBM
+Do not use for UI notifications. Write "a notification is displayed."
+
+`IBM-Word-1628` | **toggle** | preferred | Source: IBM
+Use "toggle." Not "toggle off" or "toggle on."
+
+`IBM-Word-1629` | **toolbar** | preferred | Source: IBM
+One word. Not "tool bar."
+
+`IBM-Word-1630` | **toolbox** | preferred | Source: IBM
+One word. Not "tool box."
+
+`IBM-Word-1631` | **toolkit** | preferred | Source: IBM
+One word. Not "tool kit."
+
+`IBM-Word-1632` | **tooltip** | preferred | Source: IBM
+One word, lowercase. A brief plain-text label on hover. Distinct from "hover help."
+
+`IBM-Word-1633` | **totem pole** | prohibited | Source: IBM
+Sacred object. Do not use. Use "hierarchy" or "rank."
+
+`IBM-Word-1634` | **touchscreen** | preferred | Source: IBM
+One word. Not "touch screen."
+
+`IBM-Word-1635` | **toward** | preferred | Source: IBM
+Not "towards."
+
+`IBM-Word-1636` | **tradeoff** | preferred | Source: IBM
+One word. Not "trade off" or "trade-off."
+
+`IBM-Word-1637` | **translate** | caution | Source: IBM
+Do not use for data conversion. Use "convert" or "transform."
+
+`IBM-Word-1638` | **transparent** | caution | Source: IBM
+Ambiguous. Use "undetectable" for invisible processes or "apparent" for visible processes.
+
+`IBM-Word-1639` | **tribe** | caution | Source: IBM
+Do not use for groups or teams. Use "squad of squads," "team," or "group."
+
+`IBM-Word-1640` | **troubleshoot** | preferred | Source: IBM
+One word. Not "trouble shoot."
+
+`IBM-Word-1641` | **truststore** | preferred | Source: IBM
+One word. Not "trust store."
+
+`IBM-Word-1642` | **Turkiye** | preferred | Source: IBM
+Renamed from Turkey (May 2022).
+
+`IBM-Word-1643` | **TY-RAP** | prohibited | Source: IBM
+Do not use. Use "cable tie."
+
+`IBM-Word-1644` | **typo** | prohibited | Source: IBM
+Do not use. Use "typing error" or "typographical error."
+
+`IBM-Word-1645` | **UK** | preferred | Source: IBM
+Uppercase, no periods. Not "U.K."
+
+`IBM-Word-1646` | **unallocate** | prohibited | Source: IBM
+Do not use. Use "deallocate."
+
+`IBM-Word-1647` | **unavailable** | caution | Source: IBM
+Use for an interface element that is not displayed. If displayed but not usable, use "disabled."
+
+`IBM-Word-1648` | **uncomment** | preferred | Source: IBM
+Use for removing comment characters from code.
+
+`IBM-Word-1649` | **uncompress** | prohibited | Source: IBM
+Do not use. Use "decompress."
+
+`IBM-Word-1650` | **undeploy** | caution | Source: IBM
+Use "remove" or "withdraw" if simpler.
+
+`IBM-Word-1651` | **underbar** | prohibited | Source: IBM
+Do not use. Use "underscore."
+
+`IBM-Word-1652` | **unencrypt** | prohibited | Source: IBM
+Do not use. Use "decrypt."
+
+`IBM-Word-1653` | **uninstallation** | preferred | Source: IBM
+Not "deinstallation."
+
+`IBM-Word-1654` | **UNIX** | caution | Source: IBM
+Uppercase. Use "the UNIX system." Do not use as a generic term for Linux. UNIX is a trademark.
+
+`IBM-Word-1655` | **unjar** | prohibited | Source: IBM
+Do not use. Use "extract" or "decompress."
+
+`IBM-Word-1656` | **unmount** | preferred | Source: IBM
+Use for UNIX and hardware contexts. Use "dismount" for Windows.
+
+`IBM-Word-1657` | **unrecoverable** | preferred | Source: IBM
+Not "irrecoverable" or "nonrecoverable."
+
+`IBM-Word-1658` | **unregister** | preferred | Source: IBM
+Not "deregister."
+
+`IBM-Word-1659` | **unselect** | prohibited | Source: IBM
+Do not use. Use "clear" for checkboxes or "deselect" otherwise.
+
+`IBM-Word-1660` | **untar** | prohibited | Source: IBM
+Do not use. Use "extract."
+
+`IBM-Word-1661` | **unzip** | prohibited | Source: IBM
+Do not use. Use "extract" or "decompress." "Zip" is a trademark.
+
+`IBM-Word-1662` | **up-to-date** | preferred | Source: IBM
+Hyphenated.
+
+`IBM-Word-1663` | **updation** | prohibited | Source: IBM
+Not a word. Use "update."
+
+`IBM-Word-1664` | **upgradeable** | preferred | Source: IBM
+Not "upgradable."
+
+`IBM-Word-1665` | **upward compatible** | prohibited | Source: IBM
+Do not use. Use "compatible with later versions."
+
+`IBM-Word-1666` | **US** | preferred | Source: IBM
+Uppercase, no periods. Not "U.S." unless part of an official name.
+
+`IBM-Word-1667` | **usable** | preferred | Source: IBM
+Not "useable."
+
+`IBM-Word-1668` | **USB flash drive** | preferred | Source: IBM
+Not "USB memory stick" or "USB thumb drive."
+
+`IBM-Word-1669` | **user ID** | preferred | Source: IBM
+Two words, uppercase "ID." Variable form: "userid."
+
+`IBM-Word-1670` | **username** | preferred | Source: IBM
+One word for new content. "User name" is acceptable for existing content.
+
+`IBM-Word-1671` | **using** | caution | Source: IBM
+Ambiguous gerund. Replace with "by using" or "that uses."
+
+`IBM-Word-1672` | **vanilla** | prohibited | Source: IBM
+Do not use to mean "basic" or "not customized."
+
+`IBM-Word-1673` | **Velcro** | prohibited | Source: IBM
+Trademark. Use "hook-and-loop fastener."
+
+`IBM-Word-1674` | **version** | prohibited | Source: IBM
+Do not use as a verb. Use "create a version" or "assign a version number."
+
+`IBM-Word-1675` | **versus** | preferred | Source: IBM
+Spell out. Not "vs.," "vs," or "v."
+
+`IBM-Word-1676` | **vice versa** | caution | Source: IBM
+Difficult to translate. Rewrite for clarity.
+
+`IBM-Word-1677` | **voicemail** | preferred | Source: IBM
+One word. Not "voice mail."
+
+`IBM-Word-1678` | **w/** | prohibited | Source: IBM
+Do not use. Spell out "with."
+
+`IBM-Word-1679` | **wait state** | preferred | Source: IBM
+Not "wait condition."
+
+`IBM-Word-1680` | **warm start** | preferred | Source: IBM
+Two words as a noun. Not "warmstart." Do not use as a verb.
+
+`IBM-Word-1681` | **warning notice** | prohibited | Source: IBM
+Do not use. Use "attention notice."
+
+`IBM-Word-1682` | **watsonx** | preferred | Source: IBM
+Lowercase "w" and lowercase "x." Use "IBM watsonx" on first use.
+
+`IBM-Word-1683` | **we** | caution | Source: IBM
+Do not use in technical information to refer to IBM. Not "we recommend."
+
+`IBM-Word-1684` | **web address** | preferred | Source: IBM
+Two words, lowercase "w."
+
+`IBM-Word-1685` | **webcast** | preferred | Source: IBM
+One word. Not "web cast."
+
+`IBM-Word-1686` | **webmaster** | preferred | Source: IBM
+One word. Not "webmistress."
+
+`IBM-Word-1687` | **web page** | preferred | Source: IBM
+Two words. Note: conflicts with RH-Word-145 "webpage."
+
+`IBM-Word-1688` | **WebSphere** | preferred | Source: IBM
+One word, uppercase "W" and uppercase "S."
+
+`IBM-Word-1689` | **whether or not** | caution | Source: IBM
+Use only to mean "regardless of whether." Otherwise use just "whether."
+
+`IBM-Word-1690` | **white hat hacker** | prohibited | Source: IBM
+Do not use. Use "offensive security researcher."
+
+`IBM-Word-1691` | **white space** | preferred | Source: IBM
+Two words. Use "whitespace" only in programming language contexts.
+
+`IBM-Word-1692` | **wildcard** | preferred | Source: IBM
+One word. Not "wild card." Do not use as a verb.
+
+`IBM-Word-1693` | **wiring closet** | prohibited | Source: IBM
+Do not use. Use "telecommunications closet."
+
+`IBM-Word-1694` | **wizard** | preferred | Source: IBM
+Lowercase except in titles or headings.
+
+`IBM-Word-1695` | **w/o** | prohibited | Source: IBM
+Do not use. Spell out "without."
+
+`IBM-Word-1696` | **workaround** | caution | Source: IBM
+One word as a noun. Considered jargon outside programmer documentation.
+
+`IBM-Word-1697` | **workflow** | preferred | Source: IBM
+One word. Not "work flow."
+
+`IBM-Word-1698` | **workgroup** | preferred | Source: IBM
+One word. Not "work group."
+
+`IBM-Word-1699` | **workload** | preferred | Source: IBM
+One word. Not "work load."
+
+`IBM-Word-1700` | **workspace** | preferred | Source: IBM
+One word. Not "work space."
+
+`IBM-Word-1701` | **workstation** | preferred | Source: IBM
+One word. Not "work station."
+
+`IBM-Word-1702` | **worldwide** | preferred | Source: IBM
+One word. Not "world wide" or "world-wide." Exception: "World Wide Web."
+
+`IBM-Word-1703` | **would** | caution | Source: IBM
+Use only for an unfulfilled condition. Do not use as an auxiliary verb.
+
+`IBM-Word-1704` | **X Window System** | preferred | Source: IBM
+Not "X-Windows" or "X-Window System."
+
+`IBM-Word-1705` | **zero** | preferred | Source: IBM
+Use "zero." Not "zero out."
+
+`IBM-Word-1706` | **zeros** | preferred | Source: IBM
+Not "zeroes."
+
+`IBM-Word-1707` | **zero trust** | preferred | Source: IBM
+Lowercase, no hyphen.
+
+`IBM-Word-1708` | **zip** | prohibited | Source: IBM
+Do not use as a verb. Use "compress." "Zip" is a trademark.
+
+`IBM-Word-1709` | **ZIP code** | caution | Source: IBM
+Use for US, US territories, and the Philippines only. Otherwise use "postal code."
+
+`IBM-Word-1710` | **z/OS** | preferred | Source: IBM
+Lowercase "z." Use "IBM z/OS" on first use.
+
+`IBM-Word-1711` | **zSystems** | prohibited | Source: IBM
+Do not use. Use "IBM Z" (rebranded October 2023).
+
+`IBM-Word-1712` | **large** | caution | Source: IBM Style p203
+Use for size, dimensions, or mass. Use "high" for levels or numerical values.
+
+`IBM-Word-1713` | **hexadecimal** | preferred | Source: IBM Style p151
+Use "hexadecimal" in general text. Use "hex" only for specific values.
+
+`IBM-Word-1714` | **metre** | prohibited | Source: IBM Style p161
+Do not use. Use "meter" in all content.
+
+`IBM-Word-1715` | **co-create** | preferred | Source: IBM Style p34
+Hyphenated.
+
+`IBM-Word-1716` | **co-execute** | preferred | Source: IBM Style p34
+Hyphenated.
+
+`IBM-Word-1717` | **smart paper** | preferred | Source: IBM Style p35
+Two words. Not "smartpaper."
+
+`IBM-Word-1718` | **cognitive** | caution | Source: IBM Style p26
+Use only as an adjective. Do not use as a noun.
+
+`IBM-Word-1719` | **Caucasian** | prohibited | Source: IBM Style p22
+Do not use. Use "White."
+
+`IBM-Word-1720` | **umbrella brand** | preferred | Source: IBM Style p23
+Use instead of "masterbrand."
+
+`IBM-Word-1721` | **black hat hacker** | prohibited | Source: IBM Style p25
+Do not use. Use "attacker."
+
+`IBM-Word-1722` | **pixel** | caution | Source: IBM Style p34
+Use for non-printing contexts only. See also "pel."
+
+`IBM-Word-1723` | **IBM Knowledge Center** | prohibited | Source: IBM Style p28
+Do not use. Use "IBM Documentation" or "IBM Docs."
+
+`IBM-Word-1724` | **IBM Z** | preferred | Source: IBM Style
+Uppercase "I," uppercase "Z." Rebranded from zSystems in October 2023.
+
+`IBM-Word-1725` | **on premise** | prohibited | Source: IBM Style p366
+Do not use. Use "on-prem" as an adjective before a noun or "on prem" otherwise.
+
+`IBM-Word-1726` | **cancelled** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "canceled."
+
+`IBM-Word-1727` | **centre** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "center."
+
+`IBM-Word-1728` | **colour** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "color."
+
+`IBM-Word-1729` | **fulfil** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "fulfill."
+
+`IBM-Word-1730` | **metre** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "meter."
+
+`IBM-Word-1731` | **organise** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "organize."
+
+`IBM-Word-1732` | **programme** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "program."
+
+`IBM-Word-1733` | **recognise** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "recognize."
+
+`IBM-Word-1734` | **sizeable** | prohibited | Source: IBM Style p112
+Do not use. US spelling: "sizable."
+
+`IBM-Word-1735` | **supercede** | prohibited | Source: IBM Style p112
+Incorrect spelling. Use "supersede."
+
+`IBM-Word-1736` | **server side** | caution | Source: IBM
+Noun: two words ("server side"). Adjective: hyphenated ("server-side"). Not "serverside."
+
+`IBM-Word-1737` | **set-up** | prohibited | Source: IBM
+Do not use. Use "setup" (one word) as a noun or adjective.
+
+`IBM-Word-1738` | **ship** | prohibited | Source: IBM
+Do not use as a verb to mean "include." Use "include" or "included."
+
+`IBM-Word-1739` | **shortcut** | preferred | Source: IBM
+One word. Not "short cut."
+
+`IBM-Word-1740` | **shortcut key** | prohibited | Source: IBM
+Do not use. Use "keyboard shortcut."
+
+`IBM-Word-1741` | **sign in** | caution | Source: IBM
+Verb: "sign in" (two words). "Sign in to" (three words). Not "sign into."
+
+`IBM-Word-1742` | **single sign-on** | preferred | Source: IBM
+Hyphenated. Not "single signon."
+
+`IBM-Word-1743` | **smart card** | preferred | Source: IBM
+Two words. Not "smartcard."
+
+`IBM-Word-1744` | **smartphone** | preferred | Source: IBM
+One word. Not "smart phone."
+
+`IBM-Word-1745` | **SOAP** | preferred | Source: IBM
+Do not spell out as "Simple Object Access Protocol."
+
+`IBM-Word-1746` | **soft boot** | prohibited | Source: IBM
+Do not use. Use "restart the system."
+
+`IBM-Word-1747` | **softcopy** | preferred | Source: IBM
+One word. Not "soft copy."
+
+`IBM-Word-1748` | **spawn** | prohibited | Source: IBM
+Do not use. Use "create."
+
+`IBM-Word-1749` | **spend** | prohibited | Source: IBM
+Do not use as a noun. Use "expense," "expenditure," or "outlay."
+
+`IBM-Word-1750` | **SQL** | preferred | Source: IBM
+Use the article "an" before SQL (pronunciation: S-Q-L).
